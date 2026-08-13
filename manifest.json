@@ -1,0 +1,33 @@
+{
+  "name": "تأجيري — إدارة محل تأجير العدد",
+  "short_name": "تأجيري",
+  "description": "تطبيق احترافي لإدارة محل تأجير العدد اليدوية والإنشائية. يعمل بدون إنترنت.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#1f2733",
+  "theme_color": "#1f2733",
+  "icons": [
+    {
+      "src": "/app-icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
